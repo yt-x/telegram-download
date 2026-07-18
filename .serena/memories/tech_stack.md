@@ -1,0 +1,4 @@
+- Language: JavaScript (ES2020+), IIFE userscript.
+- Target: Tampermonkey/Violentmonkey/Greasemonkey on Telegram Web (web.telegram.org, webk.telegram.org, webz.telegram.org).
+- Runtime APIs: `fetch`, `AbortController`, `File System Access API`, `unsafeWindow` (guarded), DOM.
+- No frameworks, no bundlers, no npm packages.

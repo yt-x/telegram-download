@@ -1,0 +1,6 @@
+- Project: a single-file userscript for downloading Telegram Web media.
+- File root: `C:\Users\XYT\Desktop\telegram-download\script.user.js`.
+- No build system, no package.json, no tests.
+- Validation is `node --check script.user.js`.
+- Forked from Neet-Nestor/Telegram-Media-Downloader; modified version is GreasyFork 575704.
+- Read `mem:tech_stack` for runtime context and `mem:task_completion` for done criteria.

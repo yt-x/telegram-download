@@ -1,0 +1,5 @@
+- Userscript metadata block at top (`// ==UserScript==`).
+- `@grant none`; do not use `GM_*` APIs.
+- Guard `unsafeWindow` with `typeof` and try/catch.
+- Style: currently mixed braced/unbraced single-line `if`; ESLint `curly` rule warns on unbraced bodies.
+- Prefer existing patterns when editing.

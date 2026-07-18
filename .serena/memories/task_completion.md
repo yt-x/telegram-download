@@ -1,0 +1,3 @@
+- Run `node --check script.user.js`; must return no errors.
+- Verify the `// ==UserScript==` block is present and `@grant none` is correct.
+- Do not commit unless explicitly requested.

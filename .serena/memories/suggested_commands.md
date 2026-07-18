@@ -1,0 +1,3 @@
+- Lint/syntax: `node --check script.user.js` (PowerShell).
+- Diff: `git diff -- script.user.js` (no commits required).
+- Search: `grep` or `Select-String` (PowerShell).
